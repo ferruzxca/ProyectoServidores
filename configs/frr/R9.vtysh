@@ -1,0 +1,8 @@
+configure terminal
+hostname R9
+router eigrp 10
+eigrp router-id 9.9.9.9
+network 192.168.0.32/30
+network 192.168.0.36/30
+exit
+end

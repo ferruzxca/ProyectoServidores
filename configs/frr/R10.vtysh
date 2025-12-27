@@ -1,0 +1,7 @@
+configure terminal
+hostname R10
+router eigrp 10
+eigrp router-id 10.10.10.10
+network 192.168.0.36/30
+exit
+end

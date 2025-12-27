@@ -1,0 +1,16 @@
+configure terminal
+hostname R8
+router rip
+version 2
+network 192.168.0.28/30
+network 192.168.0.32/30
+redistribute eigrp 10 metric 1
+redistribute static
+exit
+router eigrp 10
+eigrp router-id 8.8.8.8
+network 192.168.0.28/30
+network 192.168.0.32/30
+redistribute rip metric 10000 100 255 1 1500
+exit
+end
